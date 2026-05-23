@@ -1,0 +1,56 @@
+{
+  "source_root": "/Users/mac/Desktop/垃圾识别/data/生活垃圾",
+  "output_root": "/Users/mac/Cn11/garbage/datasets/garbage_detect",
+  "class_names": [
+    "metal",
+    "paper",
+    "plastic",
+    "glass"
+  ],
+  "num_images": {
+    "train": 80,
+    "val": 10,
+    "test": 10
+  },
+  "num_objects": {
+    "train": {
+      "glass": 58,
+      "plastic": 48,
+      "paper": 47,
+      "metal": 49
+    },
+    "val": {
+      "glass": 6,
+      "plastic": 7,
+      "paper": 6,
+      "metal": 6
+    },
+    "test": {
+      "glass": 7,
+      "plastic": 6,
+      "paper": 6,
+      "metal": 6
+    }
+  },
+  "label_counts": {
+    "train": {
+      "glass": 58,
+      "metal": 49,
+      "paper": 47,
+      "plastic": 48
+    },
+    "val": {
+      "glass": 6,
+      "metal": 6,
+      "paper": 6,
+      "plastic": 7
+    },
+    "test": {
+      "glass": 7,
+      "metal": 6,
+      "paper": 6,
+      "plastic": 6
+    }
+  },
+  "num_pairs": 10
+}

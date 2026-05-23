@@ -1,0 +1,9 @@
+path: /Users/mac/Cn11/garbage/datasets/garbage_detect
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: metal
+  1: paper
+  2: plastic
+  3: glass

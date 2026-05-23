@@ -1,0 +1,31 @@
+{
+  "detect_root": "/Users/mac/Cn11/garbage/datasets/garbage_detect",
+  "output_root": "/Users/mac/Cn11/garbage/datasets/garbage_cls",
+  "class_names": [
+    "metal",
+    "paper",
+    "plastic",
+    "glass"
+  ],
+  "num_crops": 252,
+  "split_counts": {
+    "train": {
+      "glass": 58,
+      "plastic": 48,
+      "paper": 47,
+      "metal": 49
+    },
+    "val": {
+      "glass": 6,
+      "plastic": 7,
+      "paper": 6,
+      "metal": 6
+    },
+    "test": {
+      "glass": 7,
+      "plastic": 6,
+      "paper": 6,
+      "metal": 6
+    }
+  }
+}

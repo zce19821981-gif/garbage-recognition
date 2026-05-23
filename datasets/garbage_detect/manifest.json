@@ -1,0 +1,904 @@
+{
+  "items": [
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (1).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_001_001_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_001_001_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (6).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_002_001_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_002_001_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (2).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_003_001_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_003_001_2.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (3).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_004_001_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_004_001_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (8).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_005_001_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_005_001_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (4).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_006_001_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_006_001_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (7).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_007_001_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_007_001_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (9).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene01_008_001_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene01_008_001_9.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (5).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene01_009_001_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene01_009_001_5.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene01",
+      "scene_name": "塑料和玻璃",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和玻璃/001 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和玻璃 - 副本/001 (10).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene01_010_001_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene01_010_001_10.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (8).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_001_005_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_001_005_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (6).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_002_005_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_002_005_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (4).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_003_005_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_003_005_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (3).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_004_005_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_004_005_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (2).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_005_005_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_005_005_2.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (5).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_006_005_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_006_005_5.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (1).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_007_005_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_007_005_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (9).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene02_008_005_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene02_008_005_9.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (7).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene02_009_005_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene02_009_005_7.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene02",
+      "scene_name": "塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和纸张/005 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和纸张 - 副本/005 (10).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene02_010_005_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene02_010_005_10.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (3).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_001_004_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_001_004_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (7).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_002_004_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_002_004_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (4).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_003_004_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_003_004_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (10).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_004_004_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_004_004_10.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (9).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_005_004_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_005_004_9.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (6).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_006_004_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_006_004_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (8).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_007_004_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_007_004_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (1).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene03_008_004_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene03_008_004_1.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (2).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene03_009_004_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene03_009_004_2.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene03",
+      "scene_name": "塑料和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料和金属/004 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料和金属 - 副本/004 (5).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene03_010_004_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene03_010_004_5.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (1).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_001_008_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_001_008_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (8).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_002_008_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_002_008_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (4).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_003_008_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_003_008_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (6).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_004_008_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_004_008_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (3).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_005_008_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_005_008_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (10).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_006_008_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_006_008_10.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (5).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_007_008_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_007_008_5.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (2).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene04_008_008_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene04_008_008_2.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (9).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene04_009_008_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene04_009_008_9.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene04",
+      "scene_name": "塑料，玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和纸张/008 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和纸张 - 副本/008 (7).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene04_010_008_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene04_010_008_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (7).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_001_007_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_001_007_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (2).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_002_007_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_002_007_2.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (10).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_003_007_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_003_007_10.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (8).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_004_007_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_004_007_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (3).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_005_007_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_005_007_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (1).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_006_007_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_006_007_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (9).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_007_007_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_007_007_9.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (5).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene05_008_007_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene05_008_007_5.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (6).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene05_009_007_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene05_009_007_6.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene05",
+      "scene_name": "塑料，玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/塑料，玻璃和金属/007 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/塑料，玻璃和金属 - 副本/007 (4).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene05_010_007_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene05_010_007_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (10).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_001_003_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_001_003_10.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (1).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_002_003_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_002_003_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (7).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_003_003_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_003_003_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (4).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_004_003_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_004_003_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (3).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_005_003_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_005_003_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (9).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_006_003_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_006_003_9.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (6).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_007_003_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_007_003_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (8).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene06_008_003_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene06_008_003_8.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (5).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene06_009_003_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene06_009_003_5.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene06",
+      "scene_name": "玻璃和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和纸张/003 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和纸张--副本/003 (2).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene06_010_003_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene06_010_003_2.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (5).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_001_002_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_001_002_5.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (9).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_002_002_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_002_002_9.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (2).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_003_002_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_003_002_2.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (4).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_004_002_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_004_002_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (8).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_005_002_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_005_002_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (3).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_006_002_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_006_002_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (6).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_007_002_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_007_002_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (10).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene07_008_002_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene07_008_002_10.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (7).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene07_009_002_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene07_009_002_7.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene07",
+      "scene_name": "玻璃和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃和金属/002 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃和金属 - 副本/002 (1).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene07_010_002_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene07_010_002_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (1).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_001_009_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_001_009_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (8).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_002_009_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_002_009_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (9).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_003_009_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_003_009_9.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (7).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_004_009_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_004_009_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (5).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_005_009_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_005_009_5.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (4).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_006_009_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_006_009_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (3).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_007_009_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_007_009_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (10).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene08_008_009_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene08_008_009_10.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (2).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene08_009_009_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene08_009_009_2.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene08",
+      "scene_name": "玻璃，金属和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属和纸张/009 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属和纸张 - 副本/009 (6).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene08_010_009_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene08_010_009_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (2).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_001_010_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_001_010_2.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (3).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_002_010_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_002_010_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (9).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_003_010_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_003_010_9.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (7).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_004_010_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_004_010_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (1).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_005_010_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_005_010_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (6).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_006_010_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_006_010_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (4).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_007_010_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_007_010_4.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (8).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene09_008_010_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene09_008_010_8.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (5).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene09_009_010_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene09_009_010_5.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene09",
+      "scene_name": "玻璃，金属，塑料和纸张",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/玻璃，金属，塑料和纸张/010 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/玻璃，金属，塑料和纸张 - 副本/010 (10).txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene09_010_010_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene09_010_010_10.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (9).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (9).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_001_006_9.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_001_006_9.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (5).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (5).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_002_006_5.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_002_006_5.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (7).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (7).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_003_006_7.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_003_006_7.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (6).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (6).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_004_006_6.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_004_006_6.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (8).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (8).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_005_006_8.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_005_006_8.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (3).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (3).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_006_006_3.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_006_006_3.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (1).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (1).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_007_006_1.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_007_006_1.txt"
+    },
+    {
+      "split": "train",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (10).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (10).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/train/scene10_008_006_10.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/train/scene10_008_006_10.txt"
+    },
+    {
+      "split": "val",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (2).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (2).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/val/scene10_009_006_2.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/val/scene10_009_006_2.txt"
+    },
+    {
+      "split": "test",
+      "scene_id": "scene10",
+      "scene_name": "纸张和金属",
+      "source_image": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/photo/纸张和金属/006 (4).jpg",
+      "source_label": "/Users/mac/Desktop/垃圾识别/data/生活垃圾/label/纸张和金属 - 副本/006 (4).xml.txt",
+      "image": "/Users/mac/Cn11/garbage/datasets/garbage_detect/images/test/scene10_010_006_4.jpg",
+      "label": "/Users/mac/Cn11/garbage/datasets/garbage_detect/labels/test/scene10_010_006_4.txt"
+    }
+  ]
+}
